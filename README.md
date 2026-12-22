@@ -33,7 +33,7 @@ Run it: `py -m http.server 8417` in this folder, then open http://localhost:8417
 
 ## Build note
 
-The site's code, layout, image conversion script, all page copy (including the home intro line) and the artworks' alt text were written by Claude (Anthropic) in Claude Code from my brief. The artwork is mine.
+The site's code, layout, image conversion script, all page copy (including the home intro line) and the artworks' alt text were written by Claude (Anthropic) in Claude Code from my brief. **The artwork is mine.**
 
 ## Publish (GitHub Pages)
 
