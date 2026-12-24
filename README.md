@@ -3,7 +3,7 @@
 A static art-only portfolio: a home page, a gallery with a large viewer, and a page per work.
 Run it: `py -m http.server 8417` in this folder, then open http://localhost:8417.
 
-**Status: prototype / in progress.**  **The 26 artworks are real **
+**Status: prototype / in progress.**  **The 26 artworks are real.**
 ## Change the content
 
 | What | Where |
