@@ -543,7 +543,7 @@ window.ARTWORKS = [
         }
       ]
     },
-    "alt": "Golden glowing mountains, spheres and a cone under an amber sky"
+    "alt": "A navy and gold cube above two brown pillars, with grey domed blocks and floating cliffs on a misty plain"
   },
   {
     "id": "first-prototype",
@@ -567,7 +567,7 @@ window.ARTWORKS = [
         }
       ]
     },
-    "alt": "A navy and gold cube above two brown pillars, with grey domed blocks and floating cliffs on a misty plain"
+    "alt": "Golden glowing mountains, spheres and a cone under an amber sky"
   },
   {
     "id": "first-prototype-1",
